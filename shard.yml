@@ -1,0 +1,10 @@
+name: ara5900
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Soil & Land Planner — Map of field plots and land use on the property (ARA 5900, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5900:
+    main: src/main.cr
